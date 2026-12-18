@@ -1,0 +1,7 @@
+pdfplumber>=0.11
+pytesseract>=0.3
+Pillow>=10
+fpdf2>=2.7
+pytest>=8
+# Optional pure-Python OCR fallback (no system binary required):
+# easyocr   # pip install easyocr  (not installable on Python 3.15 yet)

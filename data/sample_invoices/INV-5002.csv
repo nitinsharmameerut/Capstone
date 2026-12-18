@@ -1,0 +1,9 @@
+Invoice Number,INV-5002
+Vendor,Northgate Software Ltd
+Date,2024-03-26
+PO Number,PO-1002
+Item,Qty,Unit Price,Amount
+SaaS License Annual,1,1450.00,1450.00
+Subtotal,,,1450.00
+Tax,,,116.00
+Amount Due,,,1566.00

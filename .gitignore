@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Pipeline outputs (approval queue, reports, email drafts)
+output/
+
+# Editor / OS
+.vscode/
+Thumbs.db
+.DS_Store

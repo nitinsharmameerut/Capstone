@@ -1,0 +1,10 @@
+Invoice Number,INV-5001
+Vendor,Acme Office Supplies Inc
+Date,2024-03-21
+PO Number,PO-1001
+Item,Qty,Unit Price,Amount
+Printer Paper A4,10,45.00,450.00
+Toner Cartridge Black,4,80.00,320.00
+Subtotal,,,770.00
+Tax,,,61.60
+Amount Due,,,831.60
