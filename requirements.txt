@@ -1,5 +1,0 @@
-pdfplumber>=0.11
-pytesseract>=0.3
-Pillow>=10
-fpdf2>=2.7
-pytest>=8
